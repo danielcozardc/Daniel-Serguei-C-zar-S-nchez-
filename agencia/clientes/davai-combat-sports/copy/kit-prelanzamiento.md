@@ -79,6 +79,24 @@ Gancho = 0–3 s. Después: desarrollo de 5–15 s y cierre con texto "Lista en 
 | G7 | Votación | Dos prendas lado a lado, mano señala una y otra | "A o B. Tú decides." | El color más votado sale primero. Comenta A o B 👇 |
 | G8 | Detrás de cámaras | Mesa con bocetos y muestras, plano picado | "Así se monta una marca de combate desde cero." | Bocetos, muestras y muchas horas. Te lo enseñamos todo. Activa notificaciones. |
 
+## REELS DICIEMBRE · R1–R8
+Idea, gancho y CTA tal como están en `social/calendario-2026-12.md`. IG + TikTok, 21:00 (hipótesis). El texto de cierre en pantalla es el CTA de cada fila: sustituye al "Lista en la bio" genérico de G1–G8. AÚN NO SE VENDE. Nada se publica sin OK del cliente.
+
+| R | Fecha | G base | Texto en pantalla 0–3 s | Caption final |
+|---|---|---|---|---|
+| R1 | Mié 2 | — | "DAVAI significa ¡VAMOS! en ruso" | DAVAI significa «¡vamos!» en ruso. Lo que te dices antes del último asalto. Lo que te grita tu compañero cuando ya no puedes. Síguenos: esto empieza. #DavaiCombatSports #Davai #DeportesDeContacto |
+| R2 | Dom 6 | G3 | "Esto no se compra. Se entrena." | Valor: entrar al sparring. Respeto: chocar guantes con el rival. Honor: ayudar a levantarse a tu compañero. Esto no se compra. Se entrena. ¿Cuál te define? Comenta. #HonorValorRespeto #DavaiCombatSports #MMA |
+| R3 | Jue 10 | G8 | "Ropa de combate pensada para ella de verdad" | Del boceto a los 6 colores. Conjunto Guerrera: top cruzado con sujeción y leggings de tiro alto. Ropa de combate pensada para ella de verdad. Comenta tu color 👇 #DavaiCombatSports #MuayThai #FightWear |
+| R4 | Dom 13 | G7 | "A o B. Tienes hasta esta noche. Tú decides cuál sale primero" | Último día. La votación cierra hoy, domingo 13, a las 23:59. A: negro y rojo. B: rojo entero. Tú decides cuál sale primero. Comenta A o B 👇 #DavaiCombatSports #Davai #FightWear |
+| R5 | Mié 16 | G2 | "¿Aguanta? Míralo tú." | Lo estiramos, rodamos con él en el tatami y lo lavamos. ¿Aguanta? Míralo tú. Es la muestra real del rashguard. ¿Qué prueba le hacemos ahora? 👇 #DavaiCombatSports #BJJ #MMA #FightWear |
+| R6 | Dom 20 | — | "Si le regalas esto a quien entrena, acertarás." | Vendas, protector bucal, comba y bolsa para lavar guantes. Si le regalas esto a quien entrena, acertarás. Lo nuestro llega en 2027. Guárdalo y envíaselo a quien te va a regalar. #Davai #Boxeo #MuayThai #BJJ |
+| R7 | Mié 23 | — | "POV: cena de Navidad y te preguntan si sigues «con lo de pegarte»" | POV: cena de Navidad. «¿Sigues con lo de pegarte?» No me pego. Entreno. Y sí, sigo madrugando para entrenar. Etiqueta a quien te lo pregunta cada año 👇 #DavaiCombatSports #Boxeo #MuayThai #MMA |
+| R8 | Mié 30 | — | "Tu propósito no empieza el 1 de enero." | Tu propósito no empieza el 1 de enero. Empieza en tu próximo entreno. Disciplina hoy, libertad siempre. Entra en la lista (bio): en 2027 llegan los primeros DAVAI. #DavaiCombatSports #Davai #HonorValorRespeto |
+
+**Caracteres (con hashtags, emoji = 2):** R1 194 · R2 207 · R3 202 · R4 177 · R5 183 · R6 206 · R7 193 · R8 208.
+**R5 plan B (sin muestra, animación con la ficha del post 04)** · Pantalla 0–3 s: "Esto es lo que te salva del tatami." (G2) · Caption (144): Compresión y costuras planas: así está pensado el rashguard DAVAI para el tatami. ¿Qué prueba le hacemos ahora? 👇 #DavaiCombatSports #BJJ #MMA
+**Notas:** R4 solo se publica el dom 13 (el caption dice "hoy"). R6: objetos genéricos, sin logos ni nombres de marcas de terceros, ni en imagen ni en texto. R7: sketch del fundador, sin mostrar a familiares reales sin su consentimiento.
+
 ## LANDING · Lista de espera
 Objetivo: alta con consentimiento RGPD · Público: quien llega desde la bio, QR de gimnasio o velada · CTA único: el botón.
 
