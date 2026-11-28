@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{NOMBRE}} | {{SERVICIO}} en {{CIUDAD}}</title>
+  <meta name="description" content="{{META_DESCRIPCION}}">
+  <link rel="canonical" href="https://{{DOMINIO}}/">
+  <meta property="og:title" content="{{NOMBRE}} | {{SERVICIO}} en {{CIUDAD}}">
+  <meta property="og:description" content="{{META_DESCRIPCION}}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://{{DOMINIO}}/">
+  <meta property="og:image" content="https://{{DOMINIO}}/assets/img/og.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family={{FUENTE_TITULOS}}&family={{FUENTE_TEXTO}}&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "{{TIPO_NEGOCIO_SCHEMA}}",
+    "name": "{{NOMBRE}}",
+    "url": "https://{{DOMINIO}}/",
+    "telephone": "{{TELEFONO_E164}}",
+    "address": {"@type": "PostalAddress", "streetAddress": "{{CALLE}}", "addressLocality": "{{CIUDAD}}", "postalCode": "{{CP}}", "addressCountry": "ES"},
+    "openingHours": "{{HORARIO_SCHEMA}}",
+    "sameAs": ["{{INSTAGRAM_URL}}"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio" aria-label="{{NOMBRE}}, inicio">{{LOGO_O_NOMBRE}}</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <nav id="nav" class="nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+        <a class="btn btn-sm" href="{{CTA_URL}}">{{CTA_CORTO}}</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">{{EYEBROW}}</p>
+        <h1>{{TITULAR_H1}}</h1>
+        <p class="lead">{{SUBTITULO}}</p>
+        <div class="actions">
+          <a class="btn" href="{{CTA_URL}}">{{CTA_PRINCIPAL}}</a>
+          <a class="btn btn-ghost" href="#servicios">{{CTA_SECUNDARIO}}</a>
+        </div>
+        <ul class="trust">
+          <li>{{CONFIANZA_1}}</li><li>{{CONFIANZA_2}}</li><li>{{CONFIANZA_3}}</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2>{{TITULO_SERVICIOS}}</h2>
+        <p class="section-lead">{{INTRO_SERVICIOS}}</p>
+        <div class="cards">
+          <article class="card"><h3>{{SERVICIO_1}}</h3><p>{{SERVICIO_1_TEXTO}}</p></article>
+          <article class="card"><h3>{{SERVICIO_2}}</h3><p>{{SERVICIO_2_TEXTO}}</p></article>
+          <article class="card"><h3>{{SERVICIO_3}}</h3><p>{{SERVICIO_3_TEXTO}}</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2>{{TITULO_NOSOTROS}}</h2>
+          <p>{{TEXTO_NOSOTROS}}</p>
+        </div>
+        <div class="media-ph" role="img" aria-label="{{ALT_FOTO_NOSOTROS}}"></div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section">
+      <div class="container">
+        <h2>{{TITULO_GALERIA}}</h2>
+        <div class="gallery">
+          <div class="media-ph"></div><div class="media-ph"></div><div class="media-ph"></div>
+          <div class="media-ph"></div><div class="media-ph"></div><div class="media-ph"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reseñas: SOLO reales (Google o con permiso). Si no hay, borrar la sección. -->
+    <section id="opiniones" class="section section-alt">
+      <div class="container">
+        <h2>{{TITULO_OPINIONES}}</h2>
+        <div class="cards">
+          <blockquote class="card quote"><p>“{{RESENA_1}}”</p><cite>{{AUTOR_1}}</cite></blockquote>
+          <blockquote class="card quote"><p>“{{RESENA_2}}”</p><cite>{{AUTOR_2}}</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <h2>Preguntas frecuentes</h2>
+        <details><summary>{{PREGUNTA_1}}</summary><p>{{RESPUESTA_1}}</p></details>
+        <details><summary>{{PREGUNTA_2}}</summary><p>{{RESPUESTA_2}}</p></details>
+        <details><summary>{{PREGUNTA_3}}</summary><p>{{RESPUESTA_3}}</p></details>
+      </div>
+    </section>
+
+    <section id="contacto" class="section section-alt">
+      <div class="container split">
+        <div>
+          <h2>{{TITULO_CONTACTO}}</h2>
+          <p>{{TEXTO_CONTACTO}}</p>
+          <ul class="contact-list">
+            <li><strong>Dirección:</strong> {{DIRECCION}}</li>
+            <li><strong>Teléfono:</strong> <a href="tel:{{TELEFONO_E164}}">{{TELEFONO}}</a></li>
+            <li><strong>Horario:</strong> {{HORARIO}}</li>
+          </ul>
+          <!-- Formulario: Netlify Forms (atributo data-netlify) o Formspree (action). Ver README. -->
+          <form class="form" name="contacto" method="POST" data-netlify="true" action="{{FORM_ACTION}}">
+            <label>Nombre<input name="nombre" required autocomplete="name"></label>
+            <label>Teléfono o email<input name="contacto" required></label>
+            <label>Mensaje<textarea name="mensaje" rows="4"></textarea></label>
+            <label class="check"><input type="checkbox" required> He leído y acepto la <a href="privacidad.html">política de privacidad</a>.</label>
+            <button class="btn" type="submit">Enviar</button>
+          </form>
+        </div>
+        <iframe class="map" title="Mapa de {{NOMBRE}}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q={{DIRECCION_URL}}&output=embed"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© {{AÑO}} {{NOMBRE}}</p>
+      <nav><a href="aviso-legal.html">Aviso legal</a> · <a href="privacidad.html">Privacidad</a> · <a href="cookies.html">Cookies</a></nav>
+    </div>
+  </footer>
+
+  <a class="wa" href="https://wa.me/{{WHATSAPP_SIN_MAS}}?text={{WHATSAPP_MENSAJE_URL}}" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.4 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

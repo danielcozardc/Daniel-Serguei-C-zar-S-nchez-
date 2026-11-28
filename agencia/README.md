@@ -19,6 +19,8 @@ Una agencia completa dentro de Claude Code: un **director** que recibe encargos 
 | Dar de alta un cliente | `/nuevo-cliente Panadería Lola, web panaderialola.es, quieren más pedidos online` |
 | Un encargo completo | `/agencia panaderia-lola campaña de Navidad en Instagram y Meta Ads, 500€` |
 | Un especialista concreto | "Usa el agente **seo** para auditar la web de panaderia-lola" |
+| Hacer una web (600 € + 30 €/mes) | `/crear-web panaderia-lola completa` |
+| Boceto de web para un prospecto | `/crear-web barberia-x boceto` |
 | Captar un cliente | "Usa el agente **comercial** para preparar una propuesta para Gimnasio Titan" |
 | Informe mensual | `/agencia panaderia-lola informe de noviembre` (deja los CSV en `clientes/panaderia-lola/datos/`) |
 
@@ -33,6 +35,7 @@ Una agencia completa dentro de Claude Code: un **director** que recibe encargos 
 | `disenador` | Identidad visual, dirección de arte, prompts de imagen, piezas HTML→PNG |
 | `analista` | Medición, análisis de datos, informes mensuales |
 | `comercial` | Prospección, propuestas, presupuestos, onboarding |
+| `desarrollador-web` | Webs estáticas rápidas desde la plantilla base, bocetos y mantenimiento |
 
 Definiciones en `.claude/agents/`. Director y alta de clientes en `.claude/skills/`.
 
@@ -40,7 +43,8 @@ Definiciones en `.claude/agents/`. Director y alta de clientes en `.claude/skill
 ```
 agencia/
 ├── servicios-y-tarifas.md   ← pon aquí TUS precios
-├── plantillas/              ← brief, propuesta, informe
+├── plantillas/              ← brief, propuesta, informe, brief-web, web-base/
+├── procesos/                ← mantenimiento-web.md
 ├── comercial/prospectos/    ← clientes potenciales
 └── clientes/<cliente>/      ← todo el trabajo de cada cliente
     ├── brief.md · estrategia.md · propuesta.md
