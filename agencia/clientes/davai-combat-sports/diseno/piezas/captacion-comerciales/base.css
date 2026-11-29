@@ -1,0 +1,55 @@
+/* DAVAI Combat Sports — base para piezas de captación de comerciales.
+   Paleta e identidad: diseno/identidad.md. Fuentes locales (Fontsource, OFL). */
+@font-face { font-family: "Anton"; src: url("fonts/anton-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Oswald"; src: url("fonts/oswald-latin-500-normal.woff2") format("woff2"); font-weight: 500; }
+@font-face { font-family: "Oswald"; src: url("fonts/oswald-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Inter"; src: url("fonts/inter-latin-400-normal.woff2") format("woff2"); font-weight: 400; }
+@font-face { font-family: "Inter"; src: url("fonts/inter-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: "Inter"; src: url("fonts/inter-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+
+:root {
+  --negro: #0A0A0A;
+  --rojo: #E30613;        /* titulares, bloques, la V */
+  --rojo-texto: #FF3340;  /* rojo en texto pequeño (5,47:1 sobre negro) */
+  --blanco: #F2F2F2;
+  --gris: #BBBBBB;        /* párrafos (10,3:1) */
+  --divisor: #2A2A2A;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: var(--negro); }
+body { -webkit-font-smoothing: antialiased; }
+
+.lienzo {
+  position: relative;
+  overflow: hidden;
+  color: var(--blanco);
+  background:
+    radial-gradient(ellipse 60% 38% at 50% 0%, #250B0C 0%, rgba(37,11,12,0.55) 45%, rgba(10,10,10,0) 100%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.012) 0 2px, rgba(0,0,0,0) 2px 9px),
+    var(--negro);
+}
+
+/* V de marca como marca de agua (rojo oscuro a baja opacidad) */
+.v-agua { position: absolute; z-index: 0; pointer-events: none; }
+.v-agua polygon { fill: var(--rojo); }
+
+.capa { position: relative; z-index: 1; }
+
+/* Logo: DAVAI con V roja + COMBAT SPORTS espaciado */
+.logo { position: absolute; display: flex; flex-direction: column; align-items: flex-start; }
+.logo .marca { font-family: "Anton"; line-height: 1; letter-spacing: 0.005em; color: var(--blanco); }
+.logo .marca span { color: var(--rojo); }
+.logo .sub { font-family: "Oswald"; font-weight: 500; text-transform: uppercase; color: var(--blanco); line-height: 1; }
+
+.kicker { position: absolute; font-family: "Oswald"; font-weight: 600; text-transform: uppercase; color: var(--rojo-texto); line-height: 1; text-align: right; }
+
+.titular { font-family: "Anton"; text-transform: uppercase; line-height: 0.92; color: var(--blanco); }
+.titular .r { color: var(--rojo); display: block; }
+.titular .b { display: block; }
+
+.pie { position: absolute; display: flex; justify-content: space-between; align-items: center; border-top: 2px solid var(--divisor); }
+.pie .lema { font-family: "Oswald"; font-weight: 500; text-transform: uppercase; color: var(--blanco); white-space: nowrap; }
+.pie .cola { font-family: "Oswald"; font-weight: 600; text-transform: uppercase; color: var(--rojo-texto); white-space: nowrap; }
+
+.boton { display: inline-flex; align-items: center; justify-content: center; background: var(--rojo); color: #FFFFFF; font-family: "Oswald"; font-weight: 600; text-transform: uppercase; line-height: 1; }

@@ -1,0 +1,18 @@
+/* Story 1080×1920 — zonas seguras: 250 px arriba y abajo (contenido entre y=250 e y=1670) */
+.lienzo { width: 1080px; height: 1920px;
+  background:
+    radial-gradient(ellipse 70% 32% at 50% 12%, #250B0C 0%, rgba(37,11,12,0.55) 45%, rgba(10,10,10,0) 100%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.012) 0 2px, rgba(0,0,0,0) 2px 9px),
+    var(--negro); }
+.logo { left: 64px; top: 280px; }
+.logo .marca { font-size: 76px; }
+.logo .sub { font-size: 36px; letter-spacing: 0.2em; margin-top: 8px; }
+.kicker { right: 64px; top: 292px; font-size: 40px; letter-spacing: 0.3em; margin-right: -0.3em; }
+.capa { position: absolute; inset: 0; }
+.centro { position: absolute; left: 64px; right: 64px; top: 430px; bottom: 380px; display: flex; flex-direction: column; justify-content: center; }
+.centro > * { flex: none; }
+.raya { width: 140px; height: 10px; background: var(--rojo); margin-top: 44px; }
+.texto { font-family: "Inter"; color: var(--blanco); line-height: 1.3; }
+.pie { left: 64px; right: 64px; top: 1560px; height: 100px; padding-top: 4px; }
+.pie .lema { font-size: 36px; letter-spacing: 0.24em; }
+.pie .cola { font-size: 36px; letter-spacing: 0.24em; margin-right: -0.24em; }
