@@ -20,3 +20,7 @@ Gemfile.lock
 # render temporales
 __pycache__/
 videos/_tmp_*.wav
+videos/davai_cap2_ig_reel.mp4
+videos/davai_cap2_ig_feed.mp4
+videos/davai_cap2_navidad_reel.mp4
+videos/davai_cap2_navidad_feed.mp4
