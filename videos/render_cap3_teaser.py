@@ -1,5 +1,4 @@
-"""Tráiler del Capítulo 3 · El primer combate (Navidad), con viñetas del cap. 2, frases del guion
-del cap. 3 y la sudadera DAVAI como regalo final.
+"""Tráiler del Capítulo 3 · El primer combate: solo el combate, con viñetas del cap. 2 y frases del guion del cap. 3.
 
 Usage: python3 render_cap3_teaser.py [reel|feed|all]
 """
@@ -11,14 +10,14 @@ from PIL import Image, ImageDraw
 
 import render as R
 import render_cap2_ig as IG
-import render_cap2_navidad_sudadera as S
+import render_cap2 as C2
 from render import RED, WHITE, ease, font, FONT_BLACK, FONT_BOLD
 
 HERE = Path(__file__).parent
 
 
-class Teaser(S.NavidadSudadera):
-    OUTRO = ("CAPÍTULO 3 · MUY PRONTO", "FELIZ NAVIDAD, GUERREROS", "ACTIVA LAS NOTIFICACIONES")
+class Teaser(C2.Cap2):
+    OUTRO = ("CAPÍTULO 3 · MUY PRONTO", "EL PRIMER COMBATE", "ACTIVA LAS NOTIFICACIONES")
 
     def frame_card(self, seg, t, dur):
         """Black card with big lines punching in one after another."""
@@ -54,23 +53,22 @@ base = {s.get("src"): s for s in IG.STORY if s.get("src")}
 STORY = [
     dict(base["p4"], dur=2.4, noenter=True, cap=["CAPÍTULO 3", "EL PRIMER COMBATE"], shake=[0.12, 0.55],
          path=[(0, 1.55, 0.62, 0.45), (0.5, 1.4, 0.6, 0.45), (1, 1.15, 0.5, 0.45)]),
-    dict(kind="card", dur=2.2, lines=["TORNEO", "DE NAVIDAD"], red=[1], size=110),
+    dict(kind="card", dur=2.2, lines=["PRIMER", "TORNEO"], red=[1], size=110),
     dict(kind="card", dur=2.4, lines=["DAVAI…", "¿Y SI PIERDO?"], red=[1], size=96),
     dict(base["p3"], dur=4.0, cap=["NO ES NO TENER MIEDO.", "ES SUBIR AL RING CON ÉL."]),
     dict(kind="card", dur=2.8, lines=["EL GOLPE", "MÁS DIFÍCIL", "ES EL QUE AGUANTAS"], red=[2], size=86),
     dict(base["p5"], dur=3.4, cap=["Y TE LEVANTAS.", "¡DAVAI!"], shake=[0.1, 0.5]),
     dict(base["p7"], dur=3.6, cap=["HA SIDO", "UN HONOR"], shake=[0.7]),
-    dict(kind="card", dur=2.2, lines=["Y EN NOCHEBUENA…"], size=90),
-    dict(kind="product", dur=5.4),
+    dict(kind="card", dur=2.6, lines=["¿ESTÁS", "LISTO?"], red=[1], size=120),
     dict(kind="outro", dur=3.4),
 ]
 
 
 def run(which="all"):
     marks, total = IG.bounds(STORY)
-    hits = [STORY[0]["dur"]] + [t0 for s, t0 in marks if s["kind"] in ("product", "outro")]
+    hits = [STORY[0]["dur"]] + [t0 for s, t0 in marks if s["kind"] == "outro" or s.get("lines") == ["¿ESTÁS", "LISTO?"]]
     wav = HERE / "_tmp_music_cap3.wav"
-    subprocess.run([sys.executable, str(HERE / "music.py"), str(wav), f"{total:.2f}"] + [f"{h:.2f}" for h in hits] + ["--xmas"], check=True)
+    subprocess.run([sys.executable, str(HERE / "music.py"), str(wav), f"{total:.2f}"] + [f"{h:.2f}" for h in hits], check=True)
     for k, (w, h) in {"reel": (1080, 1920), "feed": (1080, 1350)}.items():
         if which in (k, "all"):
             R.render(f"cap3_teaser_{k}", w, h, STORY, renderer=Teaser)
