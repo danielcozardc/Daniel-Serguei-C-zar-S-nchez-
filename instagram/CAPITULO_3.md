@@ -2,7 +2,7 @@
 
 **Valor del capítulo:** VALOR (el capítulo 1 fue la disciplina aprendida y el 2, la disciplina en acción).
 **Ambientación:** invierno y Navidad. Entrenan en la nieve, hay un Torneo de Navidad y el capítulo acaba en Nochebuena.
-**Producto:** al final el lobo le regala al niño el rashguard DAVAI con HONOR · VALOR · RESPETO en la espalda.
+**Producto:** al final el lobo le regala al niño la **sudadera DAVAI**: negra con capucha, la V roja en el pecho y HONOR · VALOR · RESPETO en la espalda (referencia: `instagram/sudadera_honor_valor_respeto.jpg`).
 
 ---
 
@@ -19,7 +19,7 @@
 | 6 | El golpe: el niño recibe un golpe y cae sobre una rodilla. Plano dramático | Recuadro: *"El golpe más difícil es el que aguantas."* | — |
 | 7 | Se levanta y contraataca con un directo. Líneas de acción y el grito en grande | Niño: *"¡DAVAI!"* | MENTE · CUERPO · ESTRATEGIA |
 | 8 | Final del combate: los dos niños chocan los guantes y sonríen | Rival: *"Buen combate."* · Niño: *"Ha sido un honor."* | HONOR · VALOR · RESPETO |
-| 9 | Nochebuena en casa: árbol, nieve por la ventana. El lobo le da un regalo: el **rashguard DAVAI**, que el niño levanta y se ve la espalda **HONOR · VALOR · RESPETO** | Lobo: *"Para un guerrero de verdad."* · Niño: *"¡Gracias, Davai!"* | — |
+| 9 | Nochebuena en casa: árbol, nieve por la ventana. El lobo le da un regalo: la **sudadera DAVAI** con capucha. El niño la levanta y se ve la espalda con **HONOR · VALOR · RESPETO** (y la V roja en el pecho) | Lobo: *"Para un guerrero de verdad."* · Niño: *"¡Gracias, Davai!"* | — |
 | 10 | **Cierre**: banda con el logo DAVAI, "HONOR · VALOR · RESPETO", iconos, EST. 2026 | "Feliz Navidad, guerreros · Capítulo 4 muy pronto" | — |
 
 **Duración en vídeo:** unos 55 s, con gancho en la viñeta 7 ("¡DAVAI!") como apertura, igual que en el capítulo 2.
@@ -46,14 +46,18 @@ Row 3: [Left panel] Tournament day, the boy in the red corner of a small boxing 
 
 Row 4: [Left panel] The boy gets up and throws a powerful straight punch with action lines, shouting a big bubble: "¡DAVAI!". Wall slogan: "MENTE CUERPO ESTRATEGIA". [Right panel] After the fight, the boy and his opponent touch gloves and smile. Bubbles: "Buen combate." / "Ha sido un honor." Wall slogan: "HONOR VALOR RESPETO".
 
-Row 5: [Left panel] Christmas Eve at home, decorated tree, snow outside the window, the wolf hands the boy a gift: the boy holds up a black rashguard showing its back printed with "HONOR" (white), "VALOR" (red), "RESPETO" (white). Bubbles: "Para un guerrero de verdad." / "¡Gracias, Davai!". [Right panel] Closing banner: "DAVAI COMBAT SPORTS" logo, "HONOR · VALOR · RESPETO" with VALOR in red, small icons (trophy, family, wolf, mountain), "EST. 2026", text "FELIZ NAVIDAD, GUERREROS".
+Row 5: [Left panel] Christmas Eve at home, decorated tree, snow outside the window, the wolf hands the boy a gift box: the boy holds up a black hoodie (pullover with hood, white drawstrings, kangaroo pocket, small red "V" logo on the left chest) showing its back printed with three big bold condensed lines: "HONOR" (white), "VALOR" (red), "RESPETO" (white). Bubbles: "Para un guerrero de verdad." / "¡Gracias, Davai!". [Right panel] Closing banner: "DAVAI COMBAT SPORTS" logo, "HONOR · VALOR · RESPETO" with VALOR in red, small icons (trophy, family, wolf, mountain), "EST. 2026", text "FELIZ NAVIDAD, GUERREROS".
 
 High detail, consistent characters, clean readable Spanish text, no watermark.
 ```
 
 ---
 
-## 3. Texto para Instagram (cuando esté el vídeo)
+## 3. Plano final del vídeo
+
+Después de la viñeta de Nochebuena entra **la sudadera real** (delantero y trasero) con brillo rojo, nieve y el texto *"El regalo de un guerrero"*, igual que el rashguard en el Capítulo 2.
+
+## 4. Texto para Instagram (cuando esté el vídeo)
 
 ```
 CAPÍTULO 3 · El primer combate 🐺🥊🎄
@@ -61,11 +65,11 @@ CAPÍTULO 3 · El primer combate 🐺🥊🎄
 Torneo de Navidad. Miedo, frío y un golpe que tira al suelo.
 Pero el valor no es no tener miedo: es levantarse con él. ¡DAVAI!
 
-🎁 Y en Nochebuena, el regalo de un guerrero: HONOR · VALOR · RESPETO.
+🎁 Y en Nochebuena, el regalo de un guerrero: la sudadera DAVAI. HONOR · VALOR · RESPETO a la espalda.
 💬 ¿Te acuerdas de tu primer combate o tu primera clase? Cuéntamelo 👇
 🔔 Comenta "LOBO" y te aviso del capítulo 4.
 
 👉 Lista de espera en davaicombatsports.com (link en bio)
 
-#DavaiCombatSports #Davai #HonorValorRespeto #Navidad #Boxeo #MuayThai #BJJ #DeportesDeCombate #Comic #PequeñosGuerreros #PrimerCombate #Rashguard #Madrid
+#DavaiCombatSports #Davai #HonorValorRespeto #Navidad #Boxeo #MuayThai #BJJ #DeportesDeCombate #Comic #PequeñosGuerreros #PrimerCombate #Sudadera #Madrid
 ```
