@@ -107,6 +107,7 @@ for k in PANELS:
 class Ep3(C2.Cap2):
     OUTRO = ("CAPÍTULO 4 · MUY PRONTO", "UN ESTILO DE VIDA", "COMENTA \"LOBO\" Y TE AVISO")
     PRODUCT_TXT = ("LA SUDADERA", "DEL PRIMER COMBATE", "COLECCIÓN DAVAI 2026")
+    INTRO = ("C A P Í T U L O   3", "EL PRIMER", "COMBATE")
 
     def frame_product(self, seg, t, dur):
         """Hoodie turning from front (red V) to back (HONOR · VALOR · RESPETO)."""
@@ -138,15 +139,15 @@ class Ep3(C2.Cap2):
         d = ImageDraw.Draw(layer)
         a = ease((t - 0.5) / 0.4)
         if a > 0:
-            text_center(d, cx, cy - 70, "C A P Í T U L O   3", font(FONT_BLACK, 64), WHITE + (int(255 * a),))
+            text_center(d, cx, cy - 70, self.INTRO[0], font(FONT_BLACK, 64), WHITE + (int(255 * a),))
             lw = int(L.W * 0.62 * ease((t - 0.7) / 0.4))
             d.rectangle((cx - lw / 2, cy + 22, cx + lw / 2, cy + 32), fill=RED + (int(255 * a),))
         b = ease((t - 0.9) / 0.35)
         if b > 0:
             sc = 1 + 0.35 * (1 - b)
             f = font(FONT_BLACK, int(104 * sc))
-            text_center(d, cx, cy + 60 - 50 * (sc - 1), "EL PRIMER", f, WHITE + (int(255 * b),))
-            text_center(d, cx, cy + 175 - 50 * (sc - 1), "COMBATE", f, RED + (int(255 * b),))
+            text_center(d, cx, cy + 60 - 50 * (sc - 1), self.INTRO[1], f, WHITE + (int(255 * b),))
+            text_center(d, cx, cy + 175 - 50 * (sc - 1), self.INTRO[2], f, RED + (int(255 * b),))
         c = ease((t - 1.5) / 0.4)
         if c > 0:
             f = font(FONT_BOLD, 40)
