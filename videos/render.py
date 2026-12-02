@@ -35,11 +35,16 @@ BOXES = {
 }
 UP = 3  # pre-upscale factor for smoother sub-pixel crops
 CROPS = {}
+SOURCES = {}  # optional per-box source image (for multi-chapter videos)
+
+
+def src_img(name):
+    return SOURCES.get(name, COMIC)
 
 
 def crop(name):
     if name not in CROPS:
-        im = COMIC.crop(BOXES[name])
+        im = src_img(name).crop(BOXES[name])
         CROPS[name] = im.resize((im.width * UP, im.height * UP), Image.LANCZOS)
     return CROPS[name]
 
@@ -124,7 +129,7 @@ def logo_img(width):
 
 
 def make_bg(L, src):
-    im = COMIC.crop(BOXES[src])
+    im = src_img(src).crop(BOXES[src])
     s = max(L.W / im.width, L.H / im.height)
     im = im.resize((int(im.width * s) + 2, int(im.height * s) + 2), Image.BILINEAR)
     x = (im.width - L.W) // 2
