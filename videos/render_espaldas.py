@@ -27,7 +27,7 @@ class Backs(C2.Cap2):
         # bottom gradient for the words
         grad = Image.new("L", (1, L.H), 0)
         for y in range(L.H):
-            grad.putpixel((0, y), int(250 * min(1, max(0, (y / L.H - 0.55) / 0.3)) ** 1.2))
+            grad.putpixel((0, y), int(250 * min(1, max(0, (y / L.H - 0.5) / 0.32)) ** 1.2))
         im.paste((0, 0, 0), (0, 0), grad.resize((L.W, L.H)))
         layer = Image.new("RGBA", (L.W, L.H), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
