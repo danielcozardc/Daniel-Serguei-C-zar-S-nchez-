@@ -24,7 +24,7 @@ NEW = {
     "f4": (C2IMG, C2.PANELS["p2"], ["Honor es felicitar al que te ganó y volver más fuerte."], None),
     "f8": (C2IMG, C2.PANELS["p7"], ["Voy a felicitar a Leo.", "Eso es honor, guerrero. Ahora, a entrenar."], None),
     "f5": (C1, B1["p2"], ["Guardia alta. Él veía venir tu golpe.", "¡Entendido! Otra vez."], None),
-    "f6": (C2IMG, C2.PANELS["p5"], ["Cada día un poco más.", "Así se vuelve, guerrero."], None),
+    "f6": (C2IMG, C2.PANELS["p6"], ["Cada día un poco más.", "Así se vuelve, guerrero."], None),
     "f7": (C2IMG, C2.PANELS["p8"], ["¿Crees que podré ganarle?", "Con honor y trabajo, estarás listo. Siempre juntos."], None),
 }
 E3.PANELS.update(NEW)
@@ -59,7 +59,7 @@ STORY = [
     dict(kind="card", dur=3.0, lines=["HONOR", "NO ES GANAR.", "ES CÓMO PIERDES"], red=[0], size=96),
     P("f8", 4.8, ["ESO", "ES HONOR"], LR(0.2, 0.22, 0.4, 0.74), shake=[0.7]),
     P("f5", 4.4, ["VOLVER", "A EMPEZAR"], LR(0.3, 0.3, 0.22, 0.78), shake=[0.75]),
-    P("f6", 4.4, ["CADA DÍA", "UN POCO MÁS"], LR(0.25, 0.42, 0.25, 0.8)),
+    P("f6", 4.4, ["CADA DÍA", "UN POCO MÁS"], LR(0.2, 0.2, 0.2, 0.68)),
     P("f7", 5.6, ["HONOR HOY,", "REVANCHA MAÑANA"], LR(0.3, 0.3, 0.28, 0.72)),
     dict(kind="product", dur=5.4),
     dict(kind="outro", dur=3.4),
