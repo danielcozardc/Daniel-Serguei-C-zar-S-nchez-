@@ -29,8 +29,13 @@ PANELS = {
 # erase the "00:00 - 00:02" timestamps in each panel's top-left corner
 for x0, y0, _, _ in PANELS.values():
     box = (x0 + 6, y0 + 2, x0 + 112, y0 + 31)
-    patch = comic.crop((box[0], box[3], box[2], box[3] + (box[3] - box[1])))
-    comic.paste(patch.transpose(Image.FLIP_TOP_BOTTOM).filter(ImageFilter.GaussianBlur(6)), box[:2])
+    patch = comic.crop((box[0], box[3], box[2], box[3] + (box[3] - box[1]))).transpose(Image.FLIP_TOP_BOTTOM)
+    # speech bubbles can sit right under the timestamp: replace bright pixels by the dark background tone
+    bright = patch.convert("L").point(lambda v: 255 if v > 150 else 0).filter(ImageFilter.MaxFilter(5))
+    dark = [p for p, b in zip(patch.getdata(), bright.getdata()) if not b] or [(20, 20, 20)]
+    med = tuple(sorted(c[i] for c in dark)[len(dark) // 2] for i in range(3))
+    patch.paste(med, (0, 0), bright)
+    comic.paste(patch.filter(ImageFilter.GaussianBlur(6)), box[:2])
 
 R.COMIC = comic
 R.BOXES = dict(PANELS, logo=(20, 35, 278, 166), title=(22, 166, 276, 282))
