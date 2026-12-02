@@ -252,7 +252,7 @@ class Renderer:
         # entrance: slide in from alternating side with tilt; idle float
         idx = self.segs.index(seg)
         side = -1 if idx % 2 else 1
-        a = ease(t / 0.55)
+        a = 1.0 if seg.get("noenter") else ease(t / 0.55)
         float_y = 7 * math.sin(t * 2.2)
         rot = side * 7 * (1 - a) + 0.8 * math.sin(t * 1.6 + idx)
         py = L.panel_top + float_y
@@ -276,7 +276,7 @@ class Renderer:
         # caption
         layer = Image.new("RGBA", (L.W, L.H), (0, 0, 0, 0))
         d = ImageDraw.Draw(layer)
-        ca = ease((t - 0.35) / 0.45)
+        ca = 1.0 if seg.get("noenter") else ease((t - 0.35) / 0.45)
         if ca > 0:
             cy = (py + ph + 70 if not seg.get("wide") else L.panel_top + int(pw * 0.5) + 90) + int(30 * (1 - ca))
             if L.H / L.W <= 1.5:
