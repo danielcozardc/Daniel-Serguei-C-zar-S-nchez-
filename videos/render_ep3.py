@@ -14,6 +14,7 @@ import render_cap2 as C2
 import render_cap2_espalda as E  # noqa: F401  (HONOR·VALOR·RESPETO on the sunset backs, key "p8")
 import render_cap2_ig as IG
 import bubbles
+import render_cap2_navidad_sudadera as S
 from render import RED, WHITE, ease, font, text_center, FONT_BLACK, FONT_BOLD
 
 HERE = Path(__file__).parent
@@ -105,6 +106,25 @@ for k in PANELS:
 
 class Ep3(C2.Cap2):
     OUTRO = ("CAPÍTULO 4 · MUY PRONTO", "UN ESTILO DE VIDA", "COMENTA \"LOBO\" Y TE AVISO")
+    PRODUCT_TXT = ("LA SUDADERA", "DEL PRIMER COMBATE", "COLECCIÓN DAVAI 2026")
+
+    def frame_product(self, seg, t, dur):
+        """Hoodie turning from front (red V) to back (HONOR · VALOR · RESPETO)."""
+        t1, t2 = 1.9, 2.5
+        if t < t1:
+            img = S.canvas(S.FRONT, 1)
+        elif t < (t1 + t2) / 2:
+            img = S.canvas(S.FRONT, 1 - ease((t - t1) / ((t2 - t1) / 2)))
+        elif t < t2:
+            img = S.canvas(S.BACK, ease((t - (t1 + t2) / 2) / ((t2 - t1) / 2)))
+        else:
+            img = S.canvas(S.BACK, 1)
+        old = C2.PRODUCT
+        C2.PRODUCT = img
+        try:
+            return super().frame_product(seg, t, dur)
+        finally:
+            C2.PRODUCT = old
 
     def frame_intro(self, t, dur):
         L = self.L
@@ -159,6 +179,7 @@ STORY = [
     P("e6", 4.2, ["Y TE LEVANTAS.", "¡DAVAI!"], LR(0.3, 0.3, 0.38, 0.85), shake=[0.55, 0.8]),
     P("e7", 4.8, ["HAS GANADO", "CON HONOR"], LR(0.2, 0.22, 0.4, 0.74), shake=[0.7]),
     P("e8", 6.0, ["ESTO SOLO", "ACABA DE EMPEZAR"], LR(0.3, 0.3, 0.28, 0.72)),
+    dict(kind="product", dur=5.4),
     dict(kind="outro", dur=3.4),
 ]
 
@@ -169,7 +190,7 @@ def run(which="all"):
             R.CROPS[k].resize((R.CROPS[k].width // 2, R.CROPS[k].height // 2)).save(f"/tmp/claude-0/prev/{k}.png")
         return
     marks, total = IG.bounds(STORY)
-    hits = [STORY[0]["dur"]] + [t0 for s, t0 in marks if s.get("src") in ("e6", "e8") or s["kind"] == "outro"]
+    hits = [STORY[0]["dur"]] + [t0 for s, t0 in marks if s.get("src") in ("e6", "e8") or s["kind"] in ("product", "outro")]
     wav = HERE / "_tmp_music_ep3.wav"
     subprocess.run([sys.executable, str(HERE / "music.py"), str(wav), f"{total:.2f}"] + [f"{h:.2f}" for h in hits], check=True)
     for k, (w, h) in {"reel": (1080, 1920), "feed": (1080, 1350)}.items():
