@@ -1,7 +1,7 @@
 # DAVAI · Capítulo 4 · La derrota 🐺🥊
 
-**Valor del capítulo:** HUMILDAD (el capítulo 3 fue el valor de subir al ring).
-**Historia:** segundo torneo. El niño sube confiado contra un rival más fuerte, pierde a los puntos y, roto en el vestuario, le pide ayuda a Davai. El lobo le enseña que perder también enseña y vuelven a entrenar juntos. Termina con la promesa de la revancha (capítulo 5).
+**Valor del capítulo:** HONOR (el capítulo 3 fue el valor de subir al ring). Davai le enseña que el honor no es ganar: es cómo pierdes.
+**Historia:** segundo torneo. El niño sube confiado contra un rival más fuerte, pierde a los puntos y, roto en el vestuario, le pide ayuda a Davai. El lobo le enseña **honor**: felicitar al que te ganó y volver más fuerte. El niño va a felicitar a Leo y vuelven a entrenar juntos. Termina con la promesa de la revancha (capítulo 5).
 **El rival:** Leo, un niño un poco mayor y más alto, con el pelo rapado, casco y guantes azules y pantalón azul. Serio pero deportivo: al final le tiende el guante.
 **Producto:** la sudadera DAVAI negra (V roja en el pecho, HONOR · VALOR · RESPETO en la espalda), que el niño se pone para volver a entrenar.
 
@@ -17,10 +17,11 @@
 | 3 | El árbitro levanta el brazo de **Leo**. El niño, cabizbajo, con los guantes caídos | Recuadro: *"Decisión de los jueces."* | — |
 | 4 | Leo le tiende el guante con respeto y el niño lo choca, triste | Leo: *"Buen combate. La próxima será más difícil."* | HONOR · VALOR · RESPETO |
 | 5 | Vestuario: el niño sentado en el banco, mirando al suelo, con la toalla en la cabeza | Niño: *"He perdido… No sirvo para esto."* | — |
-| 6 | El lobo se sienta a su lado. El niño lo mira con los ojos llorosos | Niño: *"Davai, ayúdame. Quiero aprender de verdad."* · Lobo: *"Para eso estoy. Perder también enseña."* | DISCIPLINA · RESPETO · CONSTANCIA |
-| 7 | Primer plano del lobo, serio y sabio | Lobo: *"No has perdido, guerrero. Has aprendido. Ahora, a trabajar."* | PEQUEÑOS PASOS, GRANDES GUERREROS |
+| 6 | El lobo se sienta a su lado. El niño lo mira con los ojos llorosos | Niño: *"Davai, ayúdame. Quiero aprender de verdad."* · Lobo: *"Para eso estoy. Primero, lo más importante: el honor."* | DISCIPLINA · RESPETO · CONSTANCIA |
+| 7 | Primer plano del lobo, serio y sabio | Lobo: *"Honor es felicitar al que te ganó y volver más fuerte."* | PEQUEÑOS PASOS, GRANDES GUERREROS |
+| 7b | El niño va a buscar a Leo y le choca el guante sonriendo; el lobo mira orgulloso | Niño: *"Felicidades, Leo. Te lo ganaste."* · Lobo: *"Eso es honor, guerrero."* | HONOR · VALOR · RESPETO |
 | 8 | De vuelta al gimnasio con la **sudadera DAVAI**: el lobo le corrige la guardia; montaje de entrenos (comba, saco, flexiones) | Lobo: *"Guardia alta. Él veía venir tu golpe."* · Niño: *"¡Entendido! Otra vez."* | ENTRENA · APRENDE · SUPÉRATE |
-| 9 | Atardecer, los dos de espaldas, HONOR · VALOR · RESPETO en la espalda | Niño: *"¿Crees que podré ganarle?"* · Lobo: *"La próxima vez estarás listo. Siempre juntos."* | PEQUEÑOS GUERREROS, GRANDES HISTORIAS |
+| 9 | Atardecer, los dos de espaldas, HONOR · VALOR · RESPETO en la espalda | Niño: *"¿Crees que podré ganarle?"* · Lobo: *"Con honor y trabajo, estarás listo. Siempre juntos."* | PEQUEÑOS GUERREROS, GRANDES HISTORIAS |
 | 10 | **Cierre**: banda con el logo DAVAI, "HONOR · VALOR · RESPETO", EST. 2026 | "Capítulo 5 · La revancha" | UN ESTILO DE VIDA |
 
 ---
@@ -42,11 +43,11 @@ Row 1: [Left narrow panel] Title panel: big "DAVAI" logo, "COMBAT SPORTS", "CAP�
 
 Row 2: [Left panel] The referee raises Leo's arm; the boy stands with his head down and gloves dropped. Caption box: "Decisión de los jueces.". [Right panel] Leo offers his glove respectfully and the sad boy touches it. Bubble: "Buen combate. La próxima será más difícil." Wall slogan: "HONOR VALOR RESPETO".
 
-Row 3: [Left panel] Locker room: the boy sits alone on a bench with a towel over his head, looking at the floor. Bubble: "He perdido… No sirvo para esto.". [Right panel] The wolf sits next to him; the boy looks at him with teary eyes. Bubbles: "Davai, ayúdame. Quiero aprender de verdad." / "Para eso estoy. Perder también enseña."
+Row 3: [Left panel] Locker room: the boy sits alone on a bench with a towel over his head, looking at the floor. Bubble: "He perdido… No sirvo para esto.". [Right panel] The wolf sits next to him; the boy looks at him with teary eyes. Bubbles: "Davai, ayúdame. Quiero aprender de verdad." / "Para eso estoy. Primero, lo más importante: el honor."
 
-Row 4: [Left panel] Close-up of the wise, serious wolf. Bubble: "No has perdido, guerrero. Has aprendido. Ahora, a trabajar.". [Right panel] Back in the gym, the boy wears a black pullover hoodie (small red "V" on the chest, back printed "HONOR" white / "VALOR" red / "RESPETO" white); the wolf corrects his guard. Bubbles: "Guardia alta. Él veía venir tu golpe." / "¡Entendido! Otra vez." Wall slogan: "ENTRENA APRENDE SUPÉRATE".
+Row 4: [Left panel] Close-up of the wise, serious wolf. Bubble: "Honor es felicitar al que te ganó y volver más fuerte.". [Right panel] Back in the gym, the boy wears a black pullover hoodie (small red "V" on the chest, back printed "HONOR" white / "VALOR" red / "RESPETO" white); the wolf corrects his guard. Bubbles: "Guardia alta. Él veía venir tu golpe." / "¡Entendido! Otra vez." Wall slogan: "ENTRENA APRENDE SUPÉRATE".
 
-Row 5: [Left panel] Sunset over the city, boy and wolf seen from behind, "HONOR VALOR RESPETO" on their backs. Bubbles: "¿Crees que podré ganarle?" / "La próxima vez estarás listo. Siempre juntos.". [Right panel] Closing banner: "DAVAI COMBAT SPORTS" logo, "HONOR · VALOR · RESPETO" with VALOR in red, "EST. 2026", text "CAPÍTULO 5 · LA REVANCHA".
+Row 5: [Left panel] Sunset over the city, boy and wolf seen from behind, "HONOR VALOR RESPETO" on their backs. Bubbles: "¿Crees que podré ganarle?" / "Con honor y trabajo, estarás listo. Siempre juntos.". [Right panel] Closing banner: "DAVAI COMBAT SPORTS" logo, "HONOR · VALOR · RESPETO" with VALOR in red, "EST. 2026", text "CAPÍTULO 5 · LA REVANCHA".
 
 High detail, consistent characters, clean readable Spanish text, no watermark.
 ```
@@ -55,11 +56,11 @@ High detail, consistent characters, clean readable Spanish text, no watermark.
 
 ## 3. Vídeo (ya montado con el arte de los capítulos 1 y 2)
 
-`videos/davai_ep4_la_derrota_reel.mp4` (9:16) y `videos/davai_ep4_la_derrota_feed.mp4` (4:5), de unos 61 s:
+`videos/davai_ep4_la_derrota_reel.mp4` (9:16) y `videos/davai_ep4_la_derrota_feed.mp4` (4:5), de unos 70 s:
 - Gancho: golpe al saco con "CAPÍTULO 4 · LA DERROTA".
 - El combate en carteles negros: "SEGUNDO TORNEO · UN RIVAL MÁS FUERTE", "ASALTO 1", "ASALTO 2 · VA POR DETRÁS", "ASALTO 3 · NO LLEGA", "LOS JUECES DECIDEN…" y "HA PERDIDO".
-- Después: "Perder duele", "Davai, ayúdame", "No has perdido, has aprendido", vuelta a entrenar y la revancha.
-- Plano de la sudadera: "La sudadera de los que vuelven".
+- Después: "Perder duele", "Davai, ayúdame", **"Davai te enseña HONOR"**, cartel "HONOR NO ES GANAR. ES CÓMO PIERDES", "Voy a felicitar a Leo" / "Eso es honor, guerrero", vuelta a entrenar y "Honor hoy, revancha mañana".
+- Plano de la sudadera: "La sudadera del honor".
 
 Cuando tengas la página nueva, la monto encima con Leo de verdad.
 
@@ -71,12 +72,13 @@ CAPÍTULO 4 · La derrota 🐺🥊
 Subió confiado. El rival era más rápido. Y perdió.
 En el vestuario, solo le salió una frase: "Davai, ayúdame".
 
-Perder duele. Pero no has perdido: has aprendido. ¡DAVAI!
+Perder duele. Pero Davai le enseñó lo más importante:
+el HONOR no es ganar, es cómo pierdes. Felicitar al que te ganó y volver más fuerte. ¡DAVAI!
 
 💬 ¿Cuál ha sido la derrota que más te ha enseñado? Te leo 👇
 🔔 Comenta "LOBO" y te aviso de la revancha (capítulo 5).
 
 👉 Lista de espera en davaicombatsports.com (link en bio)
 
-#DavaiCombatSports #Davai #HonorValorRespeto #Boxeo #MuayThai #BJJ #DeportesDeCombate #Comic #PequeñosGuerreros #Derrota #Resiliencia #Sudadera #Madrid
+#DavaiCombatSports #Davai #HonorValorRespeto #Boxeo #MuayThai #BJJ #DeportesDeCombate #Comic #PequeñosGuerreros #Honor #Derrota #Sudadera #Madrid
 ```
