@@ -124,7 +124,23 @@ def riser(d):
 
 
 # ---------------- arrangement ----------------
-def build(dur, hits):
+def bell(m, d=1.6):
+    """Tubular/church-ish bell: inharmonic partials with long decay."""
+    t = t_arr(d)
+    f = note(m)
+    s = sum(a * np.sin(2 * np.pi * f * r * t) * np.exp(-t * k)
+            for r, a, k in [(1, 1, 2.2), (2.0, 0.5, 3), (2.76, 0.35, 4), (5.4, 0.2, 6), (8.9, 0.1, 9)])
+    return s * np.minimum(1, t / 0.002)
+
+
+def sleigh():
+    t = t_arr(0.18)
+    n = highpass(rng.standard_normal(len(t)), 6000) * np.exp(-t * 25)
+    jingle = sum(np.sin(2 * np.pi * f * t) for f in (5200, 6300, 7400)) * np.exp(-t * 30) * 0.15
+    return n * 0.6 + jingle
+
+
+def build(dur, hits, xmas=False):
     n = int((dur + 2.5) * SR)
     drums, bass, music, fx = (np.zeros(n) for _ in range(4))
     drop = hits[0] if hits else BEAT * 8
@@ -169,6 +185,20 @@ def build(dur, hits):
             place(music, pluck(ch[0] + a), tt + i * BEAT / 2, 0.16)
         tt += bar
         k += 1
+    if xmas:
+        # sleigh bells on 8ths across the whole track, louder after the drop
+        tt = 0.0
+        while tt < end_beat:
+            place(drums, sleigh(), tt, 0.10 if tt < drop else 0.2)
+            tt += BEAT / 2
+        # "Carol of the Bells" (Leontovych, 1916, public domain) ostinato in A minor: C B C A
+        tt = 0.0
+        while tt < end_beat - 0.01:
+            for off, mm in [(0, 72), (1, 71), (1.5, 72), (2, 69)]:
+                place(music, bell(mm), tt + off * BEAT, 0.22)
+            tt += 4 * BEAT
+        place(music, bell(81, 3.5), end_beat, 0.3)
+        place(music, bell(76, 3.5), end_beat + 0.02, 0.25)
     # outro: last chord sustain
     place(music, pad([45, 57, 60, 64], 3.5), end_beat, 0.6)
     mix = drums + bass + reverb(music, 2.5, 0.35) + reverb(fx, 1.5, 0.25)
@@ -197,6 +227,9 @@ def write(path, data):
 
 
 if __name__ == "__main__":
-    out, dur, *hits = sys.argv[1:]
-    write(out, build(float(dur), [float(h) for h in hits]))
+    args = sys.argv[1:]
+    xmas = "--xmas" in args
+    args = [a for a in args if a != "--xmas"]
+    out, dur, *hits = args
+    write(out, build(float(dur), [float(h) for h in hits], xmas=xmas))
     print(out)

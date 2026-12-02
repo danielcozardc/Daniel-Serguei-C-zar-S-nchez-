@@ -61,6 +61,8 @@ PRODUCT = cutout(photo)
 
 
 class Cap2(R.Renderer):
+    PRODUCT_TXT = ("EL RASHGUARD", "DE LOS GUERREROS", "COLECCIÓN DAVAI 2026")
+
     def frame_intro(self, t, dur):
         L = self.L
         im = Image.new("RGB", (L.W, L.H), (8, 8, 8))
@@ -137,14 +139,14 @@ class Cap2(R.Renderer):
         ta = ease((t - 0.3) / 0.5)
         fsz = 76 if tall else 60
         ty = (L.H * 0.12 if tall else L.H * 0.06) + int(25 * (1 - ta))
-        text_center(dl, cx, ty, "EL RASHGUARD", font(FONT_BLACK, fsz), WHITE + (int(255 * ta),))
-        text_center(dl, cx, ty + fsz + 10, "DE LOS GUERREROS", font(FONT_BLACK, fsz), RED + (int(255 * ta),))
+        text_center(dl, cx, ty, self.PRODUCT_TXT[0], font(FONT_BLACK, fsz), WHITE + (int(255 * ta),))
+        text_center(dl, cx, ty + fsz + 10, self.PRODUCT_TXT[1], font(FONT_BLACK, fsz), RED + (int(255 * ta),))
         ba = ease((t - 1.4) / 0.5)
         if ba > 0:
-            bw, bh = 700, 96
+            bw, bh = max(700, dl.textlength(self.PRODUCT_TXT[2], font=font(FONT_BLACK, 44)) + 90), 96
             by = (L.H * 0.8 if tall else L.H * 0.84) + int(20 * (1 - ba))
             dl.rounded_rectangle((cx - bw / 2, by, cx + bw / 2, by + bh), radius=48, fill=RED + (int(255 * ba),))
-            text_center(dl, cx, by + 22, "COLECCIÓN DAVAI 2026", font(FONT_BLACK, 44), WHITE + (int(255 * ba),))
+            text_center(dl, cx, by + 22, self.PRODUCT_TXT[2], font(FONT_BLACK, 44), WHITE + (int(255 * ba),))
         im.paste(layer, (0, 0), layer)
         return im
 

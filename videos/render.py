@@ -146,6 +146,8 @@ def make_bg(L, src):
 
 
 class Renderer:
+    OUTRO = ("UN ESTILO DE VIDA", "EST. 2026", "SÍGUENOS · ACTIVA NOTIS")
+
     def __init__(self, L, segs):
         self.L = L
         self.segs = segs
@@ -203,14 +205,15 @@ class Renderer:
         a2 = ease((t - 0.4) / 0.5)
         f1 = font(FONT_BLACK, 66)
         f2 = font(FONT_BOLD, 40)
-        text_center(d, cx, cy + 20, "UN ESTILO DE VIDA", f1, WHITE + (int(255 * a2),))
-        text_center(d, cx, cy + 110, "EST. 2026", f2, (170, 170, 170, int(255 * a2)))
+        text_center(d, cx, cy + 20, self.OUTRO[0], f1, WHITE + (int(255 * a2),))
+        text_center(d, cx, cy + 110, self.OUTRO[1], f2, (170, 170, 170, int(255 * a2)))
         a3 = ease((t - 1.0) / 0.5)
         if a3 > 0:
-            bw, bh = 640, 96
+            bf = font(FONT_BLACK, 44)
+            bw, bh = max(640, d.textlength(self.OUTRO[2], font=bf) + 90), 96
             y0 = cy + 230 + int(20 * (1 - a3))
             d.rounded_rectangle((cx - bw / 2, y0, cx + bw / 2, y0 + bh), radius=48, fill=RED + (int(255 * a3),))
-            text_center(d, cx, y0 + 22, "SÍGUENOS · ACTIVA NOTIS", font(FONT_BLACK, 44), WHITE + (int(255 * a3),))
+            text_center(d, cx, y0 + 22, self.OUTRO[2], bf, WHITE + (int(255 * a3),))
         im.paste(layer, (0, 0), layer)
         im.paste(self.footer, (0, 0), self.footer)
         return im

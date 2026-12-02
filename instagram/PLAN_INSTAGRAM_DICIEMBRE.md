@@ -121,3 +121,34 @@ Comenta A o B: el color más votado sale primero 👇
 - Borrar el duplicado de "DAVAI = VAMOS" (el de las 09:39, que tiene el texto peor formateado).
 - Añadir texto a las 5 publicaciones sin descripción (se hace a mano desde la app: Editar).
 - Dejar de seguir cuentas que no aporten, hasta bajar de 103 a unas 40 o 50.
+
+## 7. Edición navideña 🎄
+
+Todo diciembre con el mismo toque: nieve, luces rojas, doradas y verdes, y campanas en la música. El rojo DAVAI se mantiene como color principal.
+
+**Pieza principal:** `videos/davai_cap2_navidad_reel_musica.mp4`. Abre con "El lobo vuelve por Navidad", el rashguard sale con "Esta Navidad, viste como un guerrero" y cierra con "Feliz Navidad, guerreros". La música lleva cascabeles y la melodía de "Carol of the Bells" (Leontovych, 1916, de dominio público) sobre el beat.
+
+### Texto del Capítulo 2 · Navidad
+```
+CAPÍTULO 2 · Disciplina en acción 🐺🎄
+
+El lobo vuelve por Navidad. Técnica, control, Jiu-Jitsu y cuidar el cuerpo… y en la espalda lo de siempre: HONOR · VALOR · RESPETO.
+
+🎁 Esta Navidad, viste como un guerrero: colección DAVAI 2026.
+💬 ¿Qué le pedirías a Papá Noel para tu próximo entreno? Te leo 👇
+🔔 Comenta "LOBO" y te aviso del capítulo 3.
+
+👉 Lista de espera en davaicombatsports.com (link en bio)
+
+#DavaiCombatSports #Davai #HonorValorRespeto #Navidad #Navidad2026 #Boxeo #MuayThai #BJJ #DeportesDeCombate #Comic #PequeñosGuerreros #Rashguard #Madrid
+```
+
+### Ideas navideñas para el calendario
+| Idea | Formato | Cuándo |
+|---|---|---|
+| **Calendario de adviento del guerrero**: un consejo de entreno al día en Stories, del 1 al 24 | Story diaria | Todo diciembre |
+| **"Qué regalarle a alguien que entrena"**: guantes, vendas, rashguard, comba, protector… y DAVAI al final | Carrusel | Vie 11/12 |
+| **"12 asaltos de Navidad"**: circuito de 12 ejercicios para quemar el turrón | Reel | Sáb 19/12 |
+| **Especial del cómic**: el niño y el lobo entrenando en la nieve (pedírselo a la IA con el mismo estilo) | Reel + carrusel | Jue 24/12 |
+| **Felicitación**: "Feliz Navidad, guerreros" con el lobo y gorro de Papá Noel | Imagen + Story | Vie 25/12 |
+| **Propósitos de año nuevo del luchador**: disciplina > motivación | Reel | Jue 31/12 |
