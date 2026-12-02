@@ -78,7 +78,7 @@ STORY = [
          path=[(0, 1.45, 0.25, 0.3), (0.2, 1.45, 0.25, 0.3), (0.5, 1.4, 0.68, 0.32), (0.68, 1.4, 0.68, 0.32), (1, 1.02, 0.5, 0.5)]),
     dict(kind="panel", src="p6", dur=4.8, cap=["DISCIPLINA HOY,", "UN MEJOR MAÑANA"], shake=[0.72],
          path=[(0, 1.45, 0.38, 0.3), (0.2, 1.45, 0.38, 0.3), (0.5, 1.4, 0.78, 0.3), (0.65, 1.4, 0.78, 0.3), (1, 1.05, 0.5, 0.55)]),
-    dict(kind="panel", src="p7", dur=6.0, cap=["PEQUEÑOS GUERREROS,", "GRANDES HISTORIAS"],
+    dict(kind="panel", src="p7", dur=6.0, cap=["PEQUEÑOS GUERREROS,", "GRANDES HISTORIAS"], wide=True,
          path=[(0, 1.0, 0.3, 0.5), (0.15, 1.0, 0.3, 0.5), (0.6, 1.0, 0.61, 0.5), (1, 1.0, 0.61, 0.5)]),
     dict(kind="outro", dur=3.4),
 ]
@@ -217,7 +217,7 @@ class Renderer:
         sw, sh = src.size
         # panel frame size
         pw = L.W - 2 * L.margin
-        if seg["src"] == "p7":
+        if seg.get("wide"):
             ph = int(pw * 0.5)
         else:
             ph = int(pw * sh / sw)
@@ -251,7 +251,7 @@ class Renderer:
         float_y = 7 * math.sin(t * 2.2)
         rot = side * 7 * (1 - a) + 0.8 * math.sin(t * 1.6 + idx)
         py = L.panel_top + float_y
-        if seg["src"] != "p7":
+        if not seg.get("wide"):
             py += max(0, (L.max_panel_h - ph) // 2)
         px = L.margin + side * L.W * 0.9 * (1 - a) + sx
         py += sy
@@ -265,7 +265,7 @@ class Renderer:
         shadow = shadow.filter(ImageFilter.GaussianBlur(18))
         im.paste(shadow, (int(cx0) - 30, int(cy0) - 30), shadow)
         im.paste(card, (int(cx0), int(cy0)), card)
-        py = int(L.panel_top) + (max(0, (L.max_panel_h - ph) // 2) if seg["src"] != "p7" else 0)
+        py = int(L.panel_top) + (max(0, (L.max_panel_h - ph) // 2) if not seg.get("wide") else 0)
         # logo top
         im.paste(self.logo, ((L.W - self.logo.width) // 2, L.logo_y), self.logo.convert("RGBA"))
         # caption
@@ -273,7 +273,7 @@ class Renderer:
         d = ImageDraw.Draw(layer)
         ca = ease((t - 0.35) / 0.45)
         if ca > 0:
-            cy = (py + ph + 70 if seg["src"] != "p7" else L.panel_top + int(pw * 0.5) + 90) + int(30 * (1 - ca))
+            cy = (py + ph + 70 if not seg.get("wide") else L.panel_top + int(pw * 0.5) + 90) + int(30 * (1 - ca))
             if L.H / L.W <= 1.5:
                 cy = min(cy, L.footer_y - 2 * (L.cap_size + 14) - 50)
             lh = L.cap_size + 14
@@ -296,6 +296,8 @@ class Renderer:
             return self.frame_intro(t, dur)
         if seg["kind"] == "outro":
             return self.frame_outro(t, dur)
+        if seg["kind"] != "panel":
+            return getattr(self, "frame_" + seg["kind"])(seg, t, dur)
         return self.frame_panel(seg, t, dur)
 
     def total(self):
@@ -318,9 +320,9 @@ class Renderer:
             start = end
 
 
-def render(name, W, H, segs):
+def render(name, W, H, segs, renderer=None):
     L = Layout(W, H)
-    R = Renderer(L, segs)
+    R = (renderer or Renderer)(L, segs)
     n = int(R.total() * FPS)
     out = OUT / f"davai_{name}.mp4"
     cmd = [
