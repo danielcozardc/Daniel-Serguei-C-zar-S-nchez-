@@ -184,7 +184,24 @@ STORY = [
 ]
 
 
+def remux_xmas():
+    """Same video, Christmas soundtrack (sleigh bells + Carol of the Bells) instead of the plain beat."""
+    marks, total = IG.bounds(STORY)
+    hits = [STORY[0]["dur"]] + [t0 for s, t0 in marks if s.get("src") in ("e6", "e8") or s["kind"] in ("product", "outro")]
+    wav = HERE / "_tmp_music_ep3_xmas.wav"
+    subprocess.run([sys.executable, str(HERE / "music.py"), str(wav), f"{total:.2f}"] + [f"{h:.2f}" for h in hits] + ["--xmas"], check=True)
+    for k in ("reel", "feed"):
+        src = HERE / f"davai_ep3_primer_combate_{k}.mp4"
+        out = HERE / f"davai_ep3_primer_combate_{k}_navidad.mp4"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-i", str(wav), "-map", "0:v", "-map", "1:a",
+                        "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)], check=True)
+        print(out)
+    wav.unlink()
+
+
 def run(which="all"):
+    if which == "xmas":
+        return remux_xmas()
     if which == "preview":
         for k in PANELS:
             R.CROPS[k].resize((R.CROPS[k].width // 2, R.CROPS[k].height // 2)).save(f"/tmp/claude-0/prev/{k}.png")
