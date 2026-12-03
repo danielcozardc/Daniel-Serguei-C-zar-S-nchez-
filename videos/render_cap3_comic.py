@@ -1,6 +1,6 @@
 """Capítulo 3 · El primer combate, con la página de cómic definitiva (src3/comic.png).
 Se borran los tiempos de las esquinas, se reescriben los bocadillos que la IA dejó ilegibles
-y se corrigen las etiquetas de los iconos. Música navideña (la página es del torneo de Navidad).
+y se corrigen las etiquetas de los iconos. Música navideña (torneo de Navidad). La viñeta 12 (Nochebuena) no sale: todavía no es Nochebuena.
 
 Usage: python3 render_cap3_comic.py [reel|feed|all|preview]
 """
@@ -118,7 +118,6 @@ STORY = [
       hit=True),
     P(key(10), 4.6, ["GRACIAS,", "DAVAI"], LR(0.15, 0.17, 0.5, 0.82)),
     P(key(11), 4.6, ["LO MEJOR", "ESTÁ POR LLEGAR"], LR(0.2, 0.22, 0.25, 0.77)),
-    P(key(12), 4.4, ["EN NOCHEBUENA,", "EL REGALO"], ONE(0.72, 0.24)),
     P(key(13), 3.4, ["HONOR · VALOR", "· RESPETO"], [(0, 1.3, 0.35, 0.45), (1, 1.05, 0.45, 0.5)]),
     dict(kind="product", dur=5.4, hit=True),
     dict(kind="outro", dur=3.4, hit=True),
