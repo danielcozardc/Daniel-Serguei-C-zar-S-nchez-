@@ -54,6 +54,27 @@ High detail, consistent characters, clean readable Spanish text, no watermark.
 
 ---
 
+## 2b. Prompt v2 · mismo estilo que tu página del capítulo 3 (recomendado)
+
+> Pídele a la IA la página **sin tiempos** (sin "00:00 - 00:03") y con los textos exactos de abajo. Si algún bocadillo sale con letras raras, yo lo corrijo por código.
+
+```
+Vertical comic book page, 2:3 (1024x1536), cinematic 3D animated movie style (Pixar-like), same look as the previous DAVAI chapter: night boxing arena with red ropes, spotlights, Christmas lights in the background, thin white gutters, speech bubbles in Spanish. NO timestamps, NO panel numbers.
+Characters (same as before):
+- The boy (6 years old, messy brown hair) in a black DAVAI hoodie with a small red "V" on the chest and "HONOR" (white) / "VALOR" (red) / "RESPETO" (white) on the back, white fight shorts with a red V, black DAVAI headgear and gloves.
+- The wolf DAVAI (grey wolf pup, blue eyes) in a black DAVAI hoodie with the red "V".
+- NEW rival, LEO: a slightly older, taller boy with a buzz cut, blue headgear, blue gloves and blue shorts, serious but sporting.
+Layout: 4 rows x 3 panels + a bottom banner.
+Row 1: [1] Title panel: "CAPÍTULO 4", big brush title "LA DERROTA", "TORNEO DE NAVIDAD" banner, the boy walking in confident with his sports bag. [2] In the corner, the wolf warns: "Ojo, guerrero. Es rápido y pega fuerte." The boy smiles: "Tranquilo. Lo tengo." [3] Leo warming up across the ring, focused. Caption: "UN RIVAL MÁS FUERTE".
+Row 2: [4] Leo slips a punch and lands a straight on the surprised boy, action lines. Caption: "ASALTO 2". [5] The boy, tired, gloves low, Leo pressing. Caption: "NO LLEGA…". [6] The referee raises LEO's arm; the boy looks down, gloves dropped. Caption: "DECISIÓN DE LOS JUECES".
+Row 3: [7] Leo offers his glove; the sad boy touches it. Leo: "Buen combate." [8] Locker room: the boy alone on a bench, towel over his head. Boy: "He perdido, Davai… No sirvo para esto." [9] The wolf sits next to him; the boy, teary-eyed: "Davai, ayúdame." Wolf: "Para eso estoy. Primero, lo más importante: el honor."
+Row 4: [10] Close-up of the wise wolf: "Honor es felicitar al que te ganó y volver más fuerte." [11] The boy walks up to Leo and shakes his glove, smiling: "Felicidades, Leo. Te lo ganaste." The wolf watches proudly. [12] Back in the gym in the HONOR VALOR RESPETO hoodie, the boy trains on the heavy bag with the wolf. Caption: "HONOR HOY, REVANCHA MAÑANA".
+Bottom banner: "DAVAI COMBAT SPORTS" logo, "HONOR · VALOR · RESPETO" (VALOR in red), "¿CUÁL ES LA DERROTA QUE MÁS TE HA ENSEÑADO?", red button "COMENTA “LOBO”", "Y TE AVISO DEL CAPÍTULO 5", icons DISCIPLINA · FAMILIA · RESPETO · EVOLUCIÓN, "DAVAICOMBATSPORTS.COM (LINK EN BIO)".
+High detail, consistent characters, clean readable Spanish text, no watermark.
+```
+
+---
+
 ## 3. Vídeo (ya montado con el arte de los capítulos 1 y 2)
 
 `videos/davai_ep4_la_derrota_reel.mp4` (9:16) y `videos/davai_ep4_la_derrota_feed.mp4` (4:5), de unos 70 s:
