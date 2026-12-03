@@ -73,3 +73,34 @@ Temporada 2, muy pronto.
 
 #DavaiCombatSports #Davai #HonorValorRespeto #DavaiVsSombra #Boxeo #MuayThai #MMA #BJJ #Comic #PequeñosGuerreros
 ```
+
+---
+
+## Temporada 2 · Capítulo 2 · El combate (gana DAVAI)
+
+`videos/davai_vs_sombra_combate_reel_sin_musica.mp4` (9:16) y `_feed_sin_musica.mp4` (4:5); con música: `davai_vs_sombra_combate_{reel,feed}.mp4`. Unos 43 s:
+1. Cara a cara con "VS" → "DAVAI VS SOMBRA · EL COMBATE".
+2. Asalto 1: Sombra ataca con rabia (tres embestidas). Davai aguanta con la guardia alta.
+3. Primer plano de Davai: "No pierde la cabeza".
+4. Asalto 2: "Sombra se cansa. Davai respira." / "Guardia alta. Espera su momento".
+5. Asalto 3: "¡Ahora! ¡DAVAI!", combinación limpia y Sombra cae.
+6. "¡GANA DAVAI!" con confeti.
+7. "Buen combate, Sombra": Davai le tiende la pata y Sombra se levanta.
+8. "La rabia pelea. El honor gana." Cierre: capítulo 3 · El perdón.
+
+### Texto para Instagram
+```
+DAVAI VS SOMBRA · El combate 🐺⚫🥊
+
+Sombra atacó con rabia. Fuerte, rápido… y sin honor.
+Davai no perdió la cabeza: guardia alta, respirar, esperar su momento.
+Asalto 3: ¡AHORA! Y GANA DAVAI.
+
+Pero lo mejor vino después: "Buen combate, Sombra". Y le tendió la pata.
+La rabia pelea. El honor gana. ¡DAVAI!
+
+💬 ¿Sombra merece una segunda oportunidad? Te leo 👇
+🔔 Comenta "LOBO" y te aviso del capítulo 3.
+
+#davai #davaicombatsports #boxeoinfantil #honor #valor #respeto #deporteinfantil #artesmarciales #comic
+```
