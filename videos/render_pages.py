@@ -185,7 +185,9 @@ def make_renderer(base):
             view = L.footer_y - 40 - 60
             travel = max(0, ph - view)
             y = 60 - travel * ease(max(0, t - 0.4) / (dur - 0.8))
-            im.paste(pg, (L.margin, int(y)))
+            lim = view + 60                                   # keep the page above the footer
+            vis = pg.crop((0, max(0, -int(y)), pw, min(ph, lim - int(y))))
+            im.paste(vis, (L.margin, max(0, int(y))))
             im.paste(self.footer, (0, 0), self.footer)
             return im
     return Paged
