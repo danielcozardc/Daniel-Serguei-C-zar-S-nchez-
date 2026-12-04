@@ -1,6 +1,8 @@
 # DAVAI · Posts Instagram (1080×1350)
 
-**Orden de publicación recomendado:** 01 → 09 → 02 → 04 → 05 → 03 → 06 → 07 → 08
+**Orden de publicación recomendado:** 01 → 09 → 02 → 04 → 05 → 03 → 06 → 07 → 08 → 10
+
+_Imágenes organizadas por carpetas: ver [README.md](README.md)._
 
 **01 · Lanzamiento**
 Esto empieza. 🔴 Colección 2026: femenina, masculina y polo. Boxeo · Muay Thai · K1 · MMA · BJJ · Fitness. Activa notificaciones.
