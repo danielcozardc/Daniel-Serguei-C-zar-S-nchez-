@@ -20,7 +20,7 @@
 - Copy completo (copywriter) + diseño con la identidad del cliente (disenador).
 - Adaptada a móvil, formulario de contacto, botón de WhatsApp, enlace a redes y Google Maps.
 - SEO básico: títulos, descripciones, velocidad, ficha de Google Business enlazada (seo).
-- 2 rondas de cambios. Entrega orientativa: 2–3 semanas desde que el cliente envía textos/fotos.
+- 2 rondas de cambios. Entrega en 14 días desde que el cliente envía textos y fotos (boceto previo gratis en 48 h).
 - **No incluye:** tienda online/carrito, reservas o integraciones a medida, fotos profesionales, dominio ni hosting (se presupuestan aparte o los paga el cliente).
 
 **Qué incluye el mantenimiento (30 €/mes):**
