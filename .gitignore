@@ -16,3 +16,38 @@ _site/
 # counterproductive to check this file into the repository.
 # Details at https://github.com/github/pages-gem/issues/768
 Gemfile.lock
+
+# render temporales
+__pycache__/
+videos/_tmp_*.wav
+videos/davai_cap2_ig_reel.mp4
+videos/davai_cap2_ig_feed.mp4
+videos/davai_cap2_navidad_reel.mp4
+videos/davai_cap2_navidad_feed.mp4
+videos/davai_cap2_navidad_sudadera_reel.mp4
+videos/davai_cap2_navidad_sudadera_feed.mp4
+videos/davai_cap3_teaser_reel.mp4
+videos/davai_cap3_teaser_feed.mp4
+videos/davai_ep3_reel.mp4
+videos/davai_ep3_feed.mp4
+videos/davai_ep4_reel.mp4
+videos/davai_ep4_feed.mp4
+videos/davai_saga*_reel.mp4
+videos/davai_saga*_feed.mp4
+videos/_tmp_*
+videos/davai_rival_reel.mp4
+videos/davai_rival_feed.mp4
+videos/davai_pag*_reel.mp4
+videos/davai_pag*_feed.mp4
+videos/davai_cap3c_reel.mp4
+videos/davai_cap3c_feed.mp4
+videos/davai_cap3v2_reel.mp4
+videos/davai_cap3v2_feed.mp4
+videos/davai_cap4v2_reel.mp4
+videos/davai_cap4v2_feed.mp4
+videos/davai_combate_reel.mp4
+videos/davai_combate_feed.mp4
+videos/davai_pres_reel.mp4
+videos/davai_pres_feed.mp4
+videos/davai_presentacion_tmp_*.mp4
+videos/davai_presentacion_completa_tmp_*.mp4
