@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Davai Combat Sports · Honor, Valor, Respeto</title>
+<meta name="description" content="Ropa y material de boxeo, Muay Thai, MMA y BJJ para los que entrenan con cabeza. HONOR · VALOR · RESPETO.">
+<meta property="og:title" content="Davai Combat Sports">
+<meta property="og:description" content="La fuerza no es pelear, es controlarte.">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --bg:#0a0a0a; --panel:#141414; --line:#262626;
+    --text:#f2efe9; --muted:#a8a29a; --red:#c8102e; --gold:#d4a84b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+
+  /* Pantalla de entrada */
+  #intro{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:opacity .6s ease,visibility .6s ease}
+  #intro.hide{opacity:0;visibility:hidden}
+  #intro .est{letter-spacing:.4em;font-size:.75rem;color:var(--gold);margin-bottom:22px}
+  #intro h1{font-size:clamp(3rem,14vw,7rem);letter-spacing:.08em;line-height:1;font-weight:900}
+  #intro h2{font-size:clamp(1rem,4vw,1.6rem);letter-spacing:.5em;color:var(--red);font-weight:700;margin-top:10px}
+  #intro .tap{margin-top:46px;font-size:.8rem;letter-spacing:.3em;color:var(--muted);animation:pulse 1.8s infinite}
+  @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+
+  /* Cabecera */
+  header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{font-weight:900;letter-spacing:.18em;font-size:1rem}
+  .brand span{display:block;font-size:.55rem;letter-spacing:.35em;color:var(--red);font-weight:700}
+  .nav-cta{border:1px solid var(--text);padding:9px 16px;font-size:.75rem;letter-spacing:.2em;font-weight:700;transition:.2s}
+  .nav-cta:hover{background:var(--text);color:var(--bg)}
+
+  /* Hero */
+  .hero{padding:96px 0 84px;text-align:center;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 50% 0%,#1d0a0e 0%,var(--bg) 62%)}
+  .hero .est{font-size:.72rem;letter-spacing:.4em;color:var(--gold);margin-bottom:26px}
+  .hero h1{font-size:clamp(1.9rem,6.4vw,3.8rem);line-height:1.08;font-weight:900;letter-spacing:.02em;max-width:14em;margin:0 auto}
+  .hero h1 em{font-style:normal;color:var(--red)}
+  .hero p{max-width:34em;margin:24px auto 0;color:var(--muted);font-size:1.05rem}
+  .valores{margin-top:20px;letter-spacing:.35em;font-size:.8rem;color:var(--gold);font-weight:700}
+  .btns{margin-top:38px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{padding:15px 28px;font-size:.8rem;letter-spacing:.2em;font-weight:800;border:1px solid var(--text);transition:.2s}
+  .btn.primary{background:var(--red);border-color:var(--red)}
+  .btn.primary:hover{background:#e0132f}
+  .btn.ghost:hover{background:var(--text);color:var(--bg)}
+
+  /* Cinta */
+  .strip{padding:22px 0;text-align:center;font-size:.72rem;letter-spacing:.35em;color:var(--gold);border-bottom:1px solid var(--line);font-weight:700}
+
+  /* Personajes */
+  section{padding:84px 0}
+  .kicker{text-align:center;font-size:.72rem;letter-spacing:.4em;color:var(--red);font-weight:800}
+  h2.title{text-align:center;font-size:clamp(1.7rem,5vw,2.6rem);margin:12px 0 8px;font-weight:900;letter-spacing:.02em}
+  .sub{text-align:center;color:var(--muted);margin-bottom:46px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+  .card{background:var(--panel);border:1px solid var(--line);padding:34px 30px;border-top:3px solid var(--red)}
+  .card.mentor{border-top-color:var(--gold)}
+  .role{font-size:.7rem;letter-spacing:.35em;color:var(--muted);font-weight:700}
+  .card h3{font-size:2.1rem;letter-spacing:.06em;margin:6px 0 10px;font-weight:900}
+  .card p{color:var(--muted);margin-bottom:18px}
+  .card ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .card li{border:1px solid var(--line);padding:6px 12px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase}
+
+  /* Confianza */
+  .trust{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+  .trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px;text-align:center}
+  .trust-grid h4{font-size:.78rem;letter-spacing:.3em;color:var(--gold);margin-bottom:8px}
+  .trust-grid p{color:var(--muted);font-size:.95rem}
+
+  /* Contacto / pie */
+  footer{padding:64px 0 44px;text-align:center}
+  footer .logo{font-size:2rem;font-weight:900;letter-spacing:.2em}
+  footer .lema{margin-top:8px;font-size:.72rem;letter-spacing:.35em;color:var(--red);font-weight:700}
+  .contact{margin-top:30px;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;color:var(--muted);font-size:.92rem}
+  .contact a:hover{color:var(--text)}
+  .copy{margin-top:34px;font-size:.72rem;color:#5d5852}
+</style>
+</head>
+<body>
+
+<div id="intro" role="button" tabindex="0" aria-label="Entrar a la web">
+  <div class="est">EST. 1997</div>
+  <h1>DAVAI</h1>
+  <h2>COMBAT SPORTS</h2>
+  <div class="tap">TOCA PARA ENTRAR</div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="brand">DAVAI<span>COMBAT SPORTS</span></a>
+    <a class="nav-cta" href="#contacto">ESCRÍBENOS</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div class="est">EST. 1997</div>
+      <h1>LA FUERZA NO ES PELEAR, <em>ES CONTROLARTE</em></h1>
+      <p>Ropa y material de boxeo, Muay Thai, MMA y BJJ para los que entrenan con cabeza.</p>
+      <div class="valores">HONOR · VALOR · RESPETO</div>
+      <div class="btns">
+        <a class="btn primary" href="#contacto">VER LA TIENDA</a>
+        <a class="btn ghost" href="#personajes">CONOCE LA HISTORIA</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="strip">DAVAI &amp; SERGIO · HONOR · VALOR · RESPETO</div>
+
+  <section id="personajes">
+    <div class="wrap">
+      <div class="kicker">CONOCE A LOS PERSONAJES</div>
+      <h2 class="title">Pequeños guerreros, grandes historias.</h2>
+      <p class="sub">Dos personajes, un mismo camino.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="role">EL APRENDIZ</div>
+          <h3>SERGIO</h3>
+          <p>Un pequeño guerrero en constante evolución.</p>
+          <ul><li>Entrena</li><li>Compite</li><li>Aprende</li><li>Evoluciona</li></ul>
+        </article>
+        <article class="card mentor">
+          <div class="role">EL MENTOR</div>
+          <h3>DAVAI</h3>
+          <p>Para que cada pequeño guerrero descubra su mejor versión.</p>
+          <ul><li>Entrena</li><li>Enseña</li><li>Guía</li><li>Acompaña</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <div class="wrap trust-grid">
+      <div><h4>PAGO SEGURO</h4><p>Tarjeta, Apple Pay y Google Pay</p></div>
+      <div><h4>TRATO DIRECTO</h4><p>Te atiende el fundador</p></div>
+      <div><h4>DUDAS DE TALLA</h4><p>Te ayudamos por WhatsApp</p></div>
+    </div>
+  </div>
+</main>
+
+<footer id="contacto">
+  <div class="wrap">
+    <div class="logo">DAVAI</div>
+    <div class="lema">HONOR · VALOR · RESPETO · EST. 1997</div>
+    <div class="contact">
+      <a href="https://wa.me/34669090410" target="_blank" rel="noopener">WhatsApp +34 669 09 04 10</a>
+      <a href="https://instagram.com/davaicombatsports" target="_blank" rel="noopener">@davaicombatsports</a>
+      <a href="mailto:davaicombatsports@hotmail.com">davaicombatsports@hotmail.com</a>
+    </div>
+    <div class="copy">© Davai Combat Sports</div>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var intro = document.getElementById('intro');
+    function enter(){ intro.classList.add('hide'); try{ sessionStorage.setItem('davai_in','1'); }catch(e){} }
+    try{ if(sessionStorage.getItem('davai_in')==='1'){ intro.classList.add('hide'); } }catch(e){}
+    intro.addEventListener('click', enter);
+    intro.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ enter(); } });
+  })();
+</script>
+</body>
+</html>
