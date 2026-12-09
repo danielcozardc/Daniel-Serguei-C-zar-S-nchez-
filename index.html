@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Davai Combat Sports · Honor, Valor, Respeto</title>
-<meta name="description" content="Ropa y material de boxeo, Muay Thai, MMA y BJJ para los que entrenan con cabeza. HONOR · VALOR · RESPETO.">
+<meta name="description" content="Ropa para ir con carácter: sudaderas y polos Davai. HONOR · VALOR · RESPETO.">
 <meta property="og:title" content="Davai Combat Sports">
 <meta property="og:description" content="La fuerza no es pelear, es controlarte.">
 <meta property="og:type" content="website">
@@ -68,6 +68,17 @@
   .card ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
   .card li{border:1px solid var(--line);padding:6px 12px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase}
 
+
+  /* Colección */
+  .coleccion{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .coleccion .foto{display:block;width:100%;max-width:760px;height:auto;margin:0 auto 40px;border:1px solid var(--line)}
+  .prendas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .prenda{background:var(--bg);border:1px solid var(--line);padding:26px 22px;border-top:3px solid var(--red)}
+  .prenda h3{font-size:1.15rem;letter-spacing:.08em;font-weight:900}
+  .prenda p{color:var(--muted);font-size:.92rem;margin:8px 0 18px}
+  .prenda a{display:inline-block;border:1px solid var(--text);padding:9px 14px;font-size:.7rem;letter-spacing:.2em;font-weight:800;transition:.2s}
+  .prenda a:hover{background:var(--text);color:var(--bg)}
+
   /* Confianza */
   .trust{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
   .trust-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px;text-align:center}
@@ -102,16 +113,31 @@
     <div class="wrap">
       <div class="est">EST. 2026</div>
       <h1>LA FUERZA NO ES PELEAR, <em>ES CONTROLARTE</em></h1>
-      <p>Ropa y material de boxeo, Muay Thai, MMA y BJJ para los que entrenan con cabeza.</p>
+      <p>Ropa para ir con carácter. Sudaderas y polos con la V de Davai.</p>
       <div class="valores">HONOR · VALOR · RESPETO</div>
       <div class="btns">
-        <a class="btn primary" href="#contacto">VER LA TIENDA</a>
+        <a class="btn primary" href="#coleccion">VER LA COLECCIÓN</a>
         <a class="btn ghost" href="#personajes">CONOCE LA HISTORIA</a>
       </div>
     </div>
   </div>
 
   <div class="strip">DAVAI &amp; SERGIO · HONOR · VALOR · RESPETO</div>
+
+  <section id="coleccion" class="coleccion">
+    <div class="wrap">
+      <div class="kicker">LA COLECCIÓN</div>
+      <h2 class="title">Ropa para ir con carácter.</h2>
+      <p class="sub">Más que deporte. Disciplina hoy, resultados mañana.</p>
+      <img class="foto" src="img/coleccion-ropa.jpg" alt="Colección Davai: sudaderas roja, negra y azul marino y polo negro España, vistas frontal y trasera." width="1254" height="1254" loading="lazy">
+      <div class="prendas">
+        <article class="prenda"><h3>SUDADERA ROJA</h3><p>Capucha, bolsillo canguro y la V de Davai. En la espalda: DAVAI COMBAT SPORTS · HONOR · VALOR · RESPETO.</p><a href="https://wa.me/34669090410?text=Hola%2C%20quiero%20la%20sudadera%20roja%20de%20Davai" target="_blank" rel="noopener">PEDIR POR WHATSAPP</a></article>
+        <article class="prenda"><h3>SUDADERA NEGRA</h3><p>La V roja en el pecho y el lema completo en la espalda.</p><a href="https://wa.me/34669090410?text=Hola%2C%20quiero%20la%20sudadera%20negra%20de%20Davai" target="_blank" rel="noopener">PEDIR POR WHATSAPP</a></article>
+        <article class="prenda"><h3>SUDADERA AZUL MARINO</h3><p>V roja delante y HONOR · VALOR · RESPETO detrás, con VALOR en rojo.</p><a href="https://wa.me/34669090410?text=Hola%2C%20quiero%20la%20sudadera%20azul%20marino%20de%20Davai" target="_blank" rel="noopener">PEDIR POR WHATSAPP</a></article>
+        <article class="prenda"><h3>POLO NEGRO ESPAÑA</h3><p>Cuello y mangas con los colores de España. V roja delante y el lema detrás.</p><a href="https://wa.me/34669090410?text=Hola%2C%20quiero%20el%20polo%20negro%20Espa%C3%B1a%20de%20Davai" target="_blank" rel="noopener">PEDIR POR WHATSAPP</a></article>
+      </div>
+    </div>
+  </section>
 
   <section id="personajes">
     <div class="wrap">
