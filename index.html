@@ -175,6 +175,13 @@
       .whatsapp-float{width:50px;height:50px;right:16px;bottom:16px}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.marquee-track{animation:none}}
+    .shop{background:var(--bg)}.shop h2{margin:10px 0 36px;font-size:clamp(34px,5vw,64px);line-height:1;text-transform:uppercase}
+    .shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .shop-card{display:flex;flex-direction:column;gap:8px;background:var(--panel);padding:18px;color:var(--cream);text-decoration:none}
+    .shop-img{aspect-ratio:1/1;background:#fff;display:grid;place-items:center;overflow:hidden}.shop-img img{width:100%;height:100%;object-fit:contain}
+    .shop-card h3{margin:10px 0 0;font-size:20px;text-transform:uppercase}.shop-card p{margin:0;color:var(--muted);font-size:14px}
+    .shop-price{font-weight:800;font-size:22px}.shop-card .button{margin-top:8px;align-self:flex-start}.shop-all{margin:32px 0 0}
+    @media(max-width:900px){.shop-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
@@ -182,7 +189,7 @@
     <div class="wrap header-inner">
       <a class="logo" href="#inicio" aria-label="DAVAI Combat Sports, inicio"><span class="logo-mark">V</span><span>DA<span class="brand-v">V</span>AI</span></a>
       <nav class="nav" aria-label="Navegación principal">
-        <a href="#equipamiento">Equipamiento</a><a href="#coleccion">Colección</a><a href="#tallas">Tallas</a><a href="#dcs">DCS</a><a href="https://iv9dii-rw.myshopify.com/collections/all" target="_blank" rel="noopener noreferrer">Tienda</a>
+        <a href="#equipamiento">Equipamiento</a><a href="#coleccion">Colección</a><a href="#tallas">Tallas</a><a href="#dcs">DCS</a><a href="#tienda">Tienda</a>
       </nav>
       <a class="button header-cta" href="https://iv9dii-rw.myshopify.com/collections/all" target="_blank" rel="noopener noreferrer">Tienda <span class="arrow">↗</span></a>
     </div>
@@ -223,6 +230,7 @@
         </div>
       </div>
     </section>
+    <section class="section shop" id="tienda"><div class="wrap"><p class="eyebrow red">Tienda oficial</p><h2>Ropa DA<span class="red">V</span>AI ya disponible<span class="red">.</span></h2><div class="shop-grid"><a class="shop-card" href="https://iv9dii-rw.myshopify.com/products/sudadera-davai" target="_blank" rel="noopener noreferrer"><div class="shop-img"><img src="https://cdn.shopify.com/s/files/1/1069/7932/8343/files/7f7eea40634e68e49eac8ee9fde98b1c_sudadera-honor-valor-respeto.jpg?v=1796826182" alt="Sudadera DAVAI Honor · Valor · Respeto" loading="lazy"></div><h3>Sudadera DAVAI Honor · Valor · Respeto</h3><p>Negro, rojo y azul marino</p><span class="shop-price">45 €</span><span class="button">Comprar <span class="arrow">↗</span></span></a><a class="shop-card" href="https://iv9dii-rw.myshopify.com/products/polo-espana-davai" target="_blank" rel="noopener noreferrer"><div class="shop-img"><img src="https://cdn.shopify.com/s/files/1/1069/7932/8343/files/IMG_0953.png?v=1796832470" alt="Polo España DAVAI" loading="lazy"></div><h3>Polo España DAVAI</h3><p>Negro con ribetes rojigualdos</p><span class="shop-price">35 €</span><span class="button">Comprar <span class="arrow">↗</span></span></a><a class="shop-card" href="https://iv9dii-rw.myshopify.com/products/camiseta-tecnica-davai-dcs" target="_blank" rel="noopener noreferrer"><div class="shop-img"><img src="https://cdn.shopify.com/s/files/1/1069/7932/8343/files/65508106916dcd7f5e483bb6ff253bbf_camiseta-davai-dcs.png?v=1796826183" alt="Camiseta Técnica DAVAI DCS" loading="lazy"></div><h3>Camiseta Técnica DAVAI DCS</h3><p>Negro con la V roja</p><span class="shop-price">20 €</span><span class="button">Comprar <span class="arrow">↗</span></span></a></div><p class="shop-all"><a class="button outline" href="https://iv9dii-rw.myshopify.com/collections/all" target="_blank" rel="noopener noreferrer">Ver toda la tienda <span class="arrow">↗</span></a></p></div></section>
     <section class="section clothing" id="coleccion">
       <div class="wrap">
         <div class="section-heading collection-heading"><div><p class="eyebrow">La primera colección / DCS</p><h2>Ropa DA<span class="brand-v">V</span>AI</h2><p class="collection-subtitle">Fuerza · Disciplina · Actitud</p></div>
